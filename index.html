@@ -7,8 +7,13 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- Задача 2 
+    Реализуем забор данных напрямую с сервера, а не с файла data.js 
+    type="module" для файла позволяет:
+        - Доступны Импорты/Экспорты
+        - Работа с асинхронными запросами (Для того чтобы получать данные с сервера) -->
     <script src="data.js"></script>
-    <script src="main.js"></script>
+    <script src="main.js" type="module"></script> 
 
 </body>
 </html>
